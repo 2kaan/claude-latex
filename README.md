@@ -26,13 +26,13 @@ You need a terminal with inline images ([kitty](https://sw.kovidgoyal.net/kitty/
 Then, in Claude Code 2.1.275 or later:
 
 ```text
-/plugin install latex-render --marketplace sackaan/claude-latex
+/plugin install latex-render --marketplace 2kaan/claude-latex
 ```
 
 On older versions, add the marketplace first:
 
 ```text
-/plugin marketplace add sackaan/claude-latex
+/plugin marketplace add 2kaan/claude-latex
 /plugin install latex-render@claude-latex
 ```
 

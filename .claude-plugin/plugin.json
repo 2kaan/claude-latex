@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "description": "Renders LaTeX math in Claude's replies: display math as real LaTeX images (kitty/Ghostty/iTerm2), inline math as Unicode.",
   "author": {
-    "name": "sackaan"
+    "name": "2kaan"
   },
-  "homepage": "https://github.com/sackaan/claude-latex",
-  "repository": "https://github.com/sackaan/claude-latex",
+  "homepage": "https://github.com/2kaan/claude-latex",
+  "repository": "https://github.com/2kaan/claude-latex",
   "license": "GPL-3.0-only",
   "userConfig": {
     "scale": {

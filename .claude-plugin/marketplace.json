@@ -1,6 +1,6 @@
 {
   "name": "claude-latex",
-  "owner": { "name": "sackaan" },
+  "owner": { "name": "2kaan" },
   "description": "LaTeX math rendering for Claude Code's terminal.",
   "plugins": [{ "name": "latex-render", "source": "./" }]
 }
